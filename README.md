@@ -1,4 +1,4 @@
-# To-Do List Application
+# To-Do List Application -- first app
 
 This is a simple To-Do List application built with Flask. It allows users to create, read, update, and delete to-do items.
 
